@@ -61,8 +61,6 @@ export default ({
     p.rb += 0.22;
         p.c++;
         
-        console.log(p.a + " " + p.ra + " " + p.rb + " " + p.c + " " + p.g);
-
   
     if(p.c>360) { 
         p.c=0;
