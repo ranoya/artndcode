@@ -14,7 +14,8 @@ export default ({
     p.ra=0;
     p.rb=0;
     p.g=0;
-    p.b=false;
+    p.b = false;
+    p.c = 0;
     
     p.pausa = function () {
       p.noLoop();
