@@ -40,7 +40,6 @@ export default ({
     };
 
     p.draw = function () {
-      p.background(bgcolor);
       p.push();
       p.translate(document.getElementById(el).clientWidth/2, document.getElementById(el).clientHeight/2);
 
@@ -52,6 +51,8 @@ export default ({
         } else {
         p.stroke(fcolor);
         }
+
+        console.log(fcolor);
   
         p.line((document.getElementById(el).clientWidth / 5) + Math.cos(p.ra) * 30, 0, (document.getElementById(el).clientWidth / 3.3) + Math.cos(p.rb) * 30, 0);
 
