@@ -34,7 +34,8 @@ export default ({
       );
 
       p.background(fcolor);
-      p.stroke(bgcolor);
+        p.stroke(bgcolor);
+        p.strokeWeight(1);
 
     };
 
