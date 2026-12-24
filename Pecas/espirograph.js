@@ -54,6 +54,13 @@ export default ({
         }
   
         p.line((document.getElementById(el).clientWidth / 5) + Math.cos(p.ra) * 30, 0, (document.getElementById(el).clientWidth / 3.3) + Math.cos(p.rb) * 30, 0);
+
+
+        p.line(0, 0, 300, 300);
+
+        p.stroke("#FF0000");
+        p.line(0, 0, 200, 200);
+
         p.pop();
   
     p.a += 0.02;
