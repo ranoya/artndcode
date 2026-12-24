@@ -43,7 +43,7 @@ export default ({
       p.push();
       p.translate(document.getElementById(el).clientWidth/2, document.getElementById(el).clientHeight/2);
 
-  
+      
       p.rotate(p.a);
   
     if(!p.b) {
@@ -58,7 +58,9 @@ export default ({
     p.a += 0.02;
     p.ra += 0.15;
     p.rb += 0.22;
-    p.c++;
+        p.c++;
+        
+        console.log(p.a + " " + p.ra + " " + p.rb + " " + p.c + " " + p.g);
 
   
     if(p.c>360) { 
