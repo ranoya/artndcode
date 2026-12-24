@@ -52,7 +52,8 @@ export default ({
         p.stroke(fcolor);
         }
   
-    p.line((document.getElementById(el).clientWidth/5) + Math.cos(p.ra) * 30, 0, (document.getElementById(el).clientWidth/3.3) + Math.cos(p.rb) * 30, 0);
+        p.line((document.getElementById(el).clientWidth / 5) + Math.cos(p.ra) * 30, 0, (document.getElementById(el).clientWidth / 3.3) + Math.cos(p.rb) * 30, 0);
+        p.pop();
   
     p.a += 0.02;
     p.ra += 0.15;
@@ -68,7 +69,9 @@ export default ({
     if(p.g>4) {
         if (!p.b) { p.b=true; } else { p.b=false; }
        p. g=0;
-    }
+        }
+    
+    
     };
 
     p.windowResized = function () {
